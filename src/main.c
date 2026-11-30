@@ -90,7 +90,7 @@ void isiDataAwal(void) {
     daftar[2] = (Langganan){3, "YouTube_Premium", 59000, 20, "NONAKTIF"};
     daftar[3] = (Langganan){4, "iCloud_50GB", 15000, 1, "AKTIF"};
     daftar[4] = (Langganan){5, "Canva_Pro", 95000, 15, "AKTIF"};
-    jumlahData = 0;
+    jumlahData = 5;
 }
 
 void tampilkanData(void) {
