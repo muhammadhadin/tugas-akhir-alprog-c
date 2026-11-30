@@ -1,8 +1,9 @@
 # SubTracker — Sistem Manajemen Langganan Aplikasi Digital Mahasiswa
 
 **Nama:** Muhammad Hadin Aditya Utama  
-**Kelas:** 1A — S1 Mekatronika dan Kecerdasan Buatan (MKB), Universitas Pendidikan Indonesia (UPI) Kampus Purwakarta  
-**Mata Kuliah:** Algoritma dan Pemrograman C  
+**NIM:** 2612050
+**Kelas:** MKB 1A — S1 Mekatronika dan Kecerdasan Buatan (MKB), Universitas Pendidikan Indonesia (UPI) Kampus Purwakarta  
+**Mata Kuliah:** Algoritma dan Pemrograman
 
 ## Ringkasan Masalah, Calon Pengguna, Solusi, dan Batasan
 - **Masalah:** Mahasiswa kerap berlangganan berbagai layanan digital bulanan (hiburan, musik, penyimpanan awan, produktivitas, maupun AI) dengan nominal kecil dan tanggal tagihan tersebar sehingga pengeluaran bulanan sering bocor tanpa disadari.
