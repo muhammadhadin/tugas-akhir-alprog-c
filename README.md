@@ -1,7 +1,9 @@
 # SubTracker — Sistem Manajemen Langganan Aplikasi Digital Mahasiswa
 
-**Nama:** Muhammad Hadin Aditya Utama 
-**Kelas:** 1A — S1 Mekatronika dan Kecerdasan Buatan (MKB), Universitas Pendidikan Indonesia (UPI) Kampus Purwakarta  
+**Nama:** Muhammad Hadin Aditya Utama
+
+**Kelas:** 1A — S1 Mekatronika dan Kecerdasan Buatan (MKB), Universitas Pendidikan Indonesia (UPI) Kampus Purwakarta
+
 **Mata Kuliah:** Algoritma dan Pemrograman
 
 ## Ringkasan Masalah, Calon Pengguna, Solusi, dan Batasan
