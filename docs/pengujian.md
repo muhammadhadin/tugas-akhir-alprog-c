@@ -1,0 +1,12 @@
+# Dokumentasi Pengujian Program (SubTracker)
+
+Pengujian dilakukan menggunakan skenario *black-box* melalui terminal untuk memastikan seluruh fitur utama dan validasi berjalan sesuai rancangan.
+
+| No. | Skenario / Input | Hasil Diharapkan | Hasil Aktual | Status | Catatan |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Alur normal dengan masukan valid:** Pilih menu `2`, input `CapCut_Pro`, biaya `50000`, tanggal `10`, status `AKTIF`, lalu cek menu `1` dan `3`. | Data tersimpan sebagai entri ke-6 (`6/20`), muncul di tabel daftar, dan masuk perhitungan rekap pengeluaran. | Data berhasil ditambahkan dan rekap otomatis ter-update menjadi 6 layanan. | Berhasil | Input diproses dengan lancar. |
+| 2 | **Kondisi belum ada data:** Skenario `jumlahData == 0` saat memilih menu `1` (Tampilkan), `3` (Rekap), atau `5` (Cari). | Program tidak *crash* dan menampilkan pesan informasi bahwa belum ada data tersimpan. | Program menampilkan pesan `[Info] Belum ada data langganan yang tersimpan.` dan kembali ke menu utama. | Berhasil | Pengecekan kondisi kosong berfungsi. |
+| 3 | **Pencarian dengan data ditemukan:** Pilih menu `5`, masukkan kata kunci `Spotify`. | Menampilkan baris detail `Spotify_Student` beserta biaya, tanggal tagihan, dan statusnya. | Menampilkan `[DITEMUKAN] ID: 1 | Layanan: Spotify_Student | Biaya: Rp27500 | Tgl: 12 | Status: AKTIF`. | Berhasil | Mendukung pencocokan substring via `strstr`. |
+| 4 | **Pencarian dengan data tidak ditemukan:** Pilih menu `5`, masukkan kata kunci `DisneyPlus`. | Menampilkan informasi bahwa layanan tidak ditemukan tanpa mengganggu data yang ada. | Menampilkan `[Hasil] Tidak ada layanan yang cocok dengan 'DisneyPlus'.` | Berhasil | Program tetap stabil. |
+| 5 | **Pengurutan dari urutan awal belum teratur:** Pilih menu `4` saat urutan biaya awal acak (`27500, 65000, 59000, 15000, 95000`). | Data terurut menurun dari biaya termahal (`Canva_Pro` Rp95.000) hingga termurah (`iCloud_50GB` Rp15.000). | Seluruh elemen array berhasil diurutkan dengan Bubble Sort dari Rp95.000 turun ke Rp15.000. | Berhasil | Urutan sesuai kriteria. |
+| 6 | **Validasi input salah & rentang nilai:** Masukkan huruf `abc` pada menu utama, serta tanggal `35` atau status `YA` pada menu `2`. | Program menolak input yang tidak sesuai format/rentang, membersihkan *buffer*, dan meminta input ulang. | Pesan `[Error]` muncul dan program meminta input ulang tanpa mengalami *infinite loop*. | Berhasil | Validasi `scanf` dan batas rentang bekerja. |

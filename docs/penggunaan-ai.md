@@ -1,0 +1,9 @@
+# Pernyataan Penggunaan AI dan Sumber Belajar
+
+## Pernyataan Resmi
+Saya menggunakan AI dalam tugas ini. Bantuan yang saya peroleh adalah diskusi alur pengerjaan tugas akhir, perbaikan bug sintaks/indeks array dan validasi input pada kode C, penyusunan draf dokumentasi Markdown, serta panduan langkah kompilasi dan struktur repositori; bagian yang terpengaruh adalah `src/main.c`, `.gitignore`, dan dokumen pada folder `docs/`; kontribusi saya adalah menentukan topik masalah langganan aplikasi digital mahasiswa, menyusun kerangka awal program, menguji langsung seluruh menu di terminal, menyesuaikan serta menyatukan seluruh file proyek, dan mempersiapkan video presentasi; dan cara saya memeriksa hasilnya adalah mengompilasi kode menggunakan `gcc -Wall -Wextra`, menjalankan langsung seluruh skenario uji di terminal, serta meninjau kesesuaian isi setiap file dengan ketentuan tugas akhir.
+
+## Interaksi AI Paling Berpengaruh
+1. **Audit & Perbaikan Kode C:** Meminta pemeriksaan dan perbaikan kode `main.c` agar bebas bug indeks array, ukuran string mencukupi, dan validasi input berjalan aman. Keluaran diperbaiki pada bagian ukuran array `char`, indeks data awal `0..4`, `bersihkanBuffer()`, dan validasi rentang sebelum diverifikasi dengan kompilasi `gcc` dan uji jalankan langsung di terminal.
+2. **Alur Bertahap & Dokumentasi:** Meminta panduan langkah demi langkah serta draf dokumen (`usulan-masalah.md`, `rancangan.md`, `laporan.md`, `pengujian.md`, `catatan-proses.md`, `penggunaan-ai.md`). Seluruh draf diperiksa kesesuaiannya dengan syarat PDF tugas akhir dan hasil pengujian aktual sebelum disimpan.
+3. **Kompilasi & Struktur Repositori:** Meminta arahan kompilasi di PowerShell serta struktur folder dan `.gitignore`. Perintah dijalankan langsung di terminal dan hasilnya dicek agar file *executable* (`*.exe`) tidak masuk ke daftar unggahan repositori.
