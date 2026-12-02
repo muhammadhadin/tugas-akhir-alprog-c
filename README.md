@@ -6,6 +6,9 @@
 
 **Mata Kuliah:** Algoritma dan Pemrograman
 
+## Video Presentasi
+- [Video Presentasi SubTracker (YouTube)](https://youtu.be/V_IbTldTUYo)
+
 ## Ringkasan Masalah, Calon Pengguna, Solusi, dan Batasan
 - **Masalah:** Mahasiswa kerap berlangganan berbagai layanan digital bulanan (hiburan, musik, penyimpanan awan, produktivitas, maupun AI) dengan nominal kecil dan tanggal tagihan tersebar sehingga pengeluaran bulanan sering bocor tanpa disadari.
 - **Calon Pengguna:** Mahasiswa yang mengelola pengeluaran pribadi dan anggaran bulanan dari berbagai langganan aplikasi digital.

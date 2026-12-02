@@ -10,7 +10,7 @@ typedef struct {
     char namaLayanan[MAX_NAMA];
     int biayaBulanan;
     int tanggalTagihan;
-    char statusAutoRenew[MAX_STATUS];
+    char statusAutoRenew[MAX_STATUS];   
 } Langganan;
 
 Langganan daftar[MAX_DATA];
@@ -245,6 +245,7 @@ void cariNamaLayanan(void) {
             ditemukan = 1;
         }
     }
+
 
     if (!ditemukan) {
         printf("[Hasil] Tidak ada layanan yang cocok dengan '%s'.\n", kataKunci);
