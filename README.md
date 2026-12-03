@@ -7,7 +7,7 @@
 **Mata Kuliah:** Algoritma dan Pemrograman
 
 ## Video Presentasi
-- [Video Presentasi SubTracker (YouTube)](https://youtu.be/V_IbTldTUYo)
+- [Video Presentasi SubTracker (YouTube)](https://youtu.be/EAa1iT04fvs)
 
 ## Ringkasan Masalah, Calon Pengguna, Solusi, dan Batasan
 - **Masalah:** Mahasiswa kerap berlangganan berbagai layanan digital bulanan (hiburan, musik, penyimpanan awan, produktivitas, maupun AI) dengan nominal kecil dan tanggal tagihan tersebar sehingga pengeluaran bulanan sering bocor tanpa disadari.
